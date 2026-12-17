@@ -20,9 +20,11 @@ def paket_isle(paket):
     if arp.op == 1:
         sayac["request"] += 1
         tur = "request"
-    else:
+    elif arp.op == 2:
         sayac["reply"] += 1
         tur = "reply"
+    else:
+        return
     print(tur, arp.psrc, arp.hwsrc, "->", arp.pdst)
 
 
