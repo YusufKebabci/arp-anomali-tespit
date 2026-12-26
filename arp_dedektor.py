@@ -14,6 +14,8 @@ if len(sys.argv) > 2:
     SURE = int(sys.argv[2])
 if len(sys.argv) > 3:
     KRITIK_IPLER = sys.argv[3].split(",")
+if len(sys.argv) > 4:
+    ESIK = int(sys.argv[4])
 
 ip_mac_tablosu = {}
 bulgular = {}
